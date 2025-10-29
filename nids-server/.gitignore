@@ -1,0 +1,25 @@
+.env
+.venv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Logs
+logs/
+*.log
+
+# Artifacts and uploads
+artifacts/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/

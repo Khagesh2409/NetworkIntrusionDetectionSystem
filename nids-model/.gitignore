@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Data artifacts (keep raw, ignore heavy outputs)
+/data/
+!KDDTrain+.txt
+*.csv
+*.parquet
+*.joblib
+*.pkl
+*.model
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+KDDTrain+.txt

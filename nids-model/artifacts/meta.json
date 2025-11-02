@@ -1,0 +1,21 @@
+{
+  "label_convention": "target: 1=attack, 0=normal",
+  "categoricals": [
+    "protocol_type",
+    "service",
+    "flag"
+  ],
+  "all_zero_cols_dropped": [
+    "num_outbound_cmds"
+  ],
+  "selected_top2": [
+    "RandomForest",
+    "ANN"
+  ],
+  "best_model_name": "ANN",
+  "timestamp": "2025-11-02T21:36:15.943937Z",
+  "artifact_files": [
+    "artifacts/preprocessor.joblib",
+    "artifacts/best_ann.h5"
+  ]
+}

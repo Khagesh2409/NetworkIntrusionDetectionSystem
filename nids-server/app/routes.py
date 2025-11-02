@@ -1,7 +1,7 @@
 from __future__ import annotations
 from flask import Blueprint, request
 from werkzeug.exceptions import BadRequest
-from .model import predict_one, get_pipeline
+from .model import predict_one, get_predictor
 from .simulator import simulate_features, AttackType
 
 api_bp = Blueprint("api", __name__)
@@ -9,7 +9,7 @@ api_bp = Blueprint("api", __name__)
 @api_bp.get("/health")
 def health():
     try:
-        get_pipeline()
+        get_predictor()
         model_loaded = True
     except Exception:
         model_loaded = False
